@@ -27,7 +27,7 @@ lastpage: 2754
 page: 2746-2754
 order: 2746
 cycles: false
-bibtex_author: Diakonikolas, Jelena and Daskalakis, Constantinos and Jordan, Michael
+bibtex_author: Diakonikolas, Jelena and Daskalakis, Constantinos and Jordan, Michael I.
 author:
 - given: Jelena
   family: Diakonikolas
